@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100">
+  <path fill="#005BA1" d="M20 20h40l20 40 20-40h40l-40 80h-40z"/>
+  <text x="150" y="75" font-family="Arial, sans-serif" font-weight="bold" font-size="60" fill="#005BA1">VNPAY</text>
+  <rect x="0" y="90" width="400" height="10" fill="#E31D2C"/>
+</svg>
